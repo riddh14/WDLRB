@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>CSS EXAMPLE</title>
+        
+        <style>
+        h2{
+            color:blue;
+            text-align:center;
+        }
+
+        table{
+            border-collapse:collapse;
+            width:50%;
+        }
+
+        th{
+            background-color:lightgray;
+        }
+
+        th,td{
+            border:1px solid black;
+            padding:10px;
+            text-align:center;
+        }
+        </style>
+
+        <link rel="stylesheet" href="style.css">
+        </head>
+
+        <body>
+            <center>
+                <h1 style color:red ; text-align:center>
+                STUDENT INFO 
+            </h1>
+
+            <h2>USING INTERNAL CSS</h2>
+            <table>
+                <tr>
+                    <th>NAME</th>
+                    <th>COURSE</th>
+                    <th>CITY</th>
+                </tr>
+                <tr> 
+                <td>RIDDHI BACCHEWAR</td>
+                <td>COMPUTER ENGINEERING</td>
+                <td>PUNE</td>
+                </tr>
+            </table>
+
+            </center>
+        </body>
+        </html>
+        

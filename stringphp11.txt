@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>String Manipulation</title>
+</head>
+
+<body>
+
+<?php
+
+$string = "Hello Student";
+
+echo "<h2>PHP String Manipulation Program</h2>";
+
+echo "Original String: " . $string;
+
+echo "<br><br>";
+
+/* Length of String */
+echo "Length of String: " . strlen($string);
+
+echo "<br><br>";
+
+/* Reverse String */
+echo "Reverse String: " . strrev($string);
+
+echo "<br><br>";
+
+/* Substring */
+echo "Substring (0 to 5): " . substr($string, 0, 5);
+
+?>
+
+</body>
+</html>

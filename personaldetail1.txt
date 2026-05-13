@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <metacharset="UTF=8">
+        <title>Student information</title>
+    </head>
+    <body>
+        <h1><u>Personal details</u></h1>
+        <p><b>Name :</b>Riddhi</p>
+        <p><i>College : </i>NMIET</p>
+        <P><strong>Branch :</strong> Computer Engineering</p>
+            <p><em>City: </em> Pune </p>
+            <p><mark> Hobby :</mark> Coding</p>
+            <p> E-mail: riddhi@bacchewar </p>
+    </body>
+</html>

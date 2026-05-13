@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <title>Javascript dom</title>
+    <script>
+        function changeText() {
+            document.getElementById("demo").innerHTML= 
+            "welcome to javascript DOM" ;
+
+        }
+    </script>
+</head>
+<body>
+    <center>
+            <h2 id="demo">HELLO STUDENT</h2>
+            <button onClick="changeText()">
+            click here 
+            </button>
+    </center>
+</body>
+</html>

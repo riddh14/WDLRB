@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Form validation</title>
+        <script>
+            function validateForm() {
+                var name=document.forms["myForm"]["name"].value;
+                var email=document.forms["myForm"]["email"].value;
+            if(name=="" || email==""){
+                alert("All fields are required");
+                return false;
+            }
+
+            if(email.indexOf("@")== -1 || email.indexOf(".")== -1){
+                alert("Enter valid email address");
+                return false;
+            }
+
+            alert("Form submitted succesfully");
+            return true;
+            }
+        </script>
+        </head>
+        <body>
+            <center>
+            <h2>Registration Form</h2>
+            <form name="myForm" onsubmit="return validateForm()">
+                Name:
+                <input type="text" name="name">
+
+                <br><br>
+
+                email:
+                <input type="email" name="email">
+                <br><br>
+
+                
+                <input type="submit" value="submit">
+                <br><br>
+            </form>
+            </center>
+        </body>
+</html?

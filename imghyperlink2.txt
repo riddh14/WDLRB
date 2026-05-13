@@ -1,0 +1,42 @@
+<DOCTYPE html>
+    <html>
+        <head>
+            <meta charshet="UTF-8">
+            <title>Nested table web page</title>
+        </head>
+        <body>
+            <center>
+            <h1 align="center" >Student infromation </h1>
+            <br> <br>
+
+            <img src="student.jpg" alt="Student Image" width= "200"  height ="200">
+            <br><br>
+
+            <a href="https://www.google.com" target="_blank">
+                VISIT GOOGLE 
+                </a>
+                <br><br>
+
+                <table border="1" cellpadding="10">
+                    <tr>
+                        <th>Student</th>
+                        <th>Details</th>
+                    </tr>
+                    <tr>
+                    <td>Riddhi Bacchewar</td>
+                    <td>
+
+                    <table border="1" cellpadding="5">
+                    <tr>
+                        <th>Course</th>
+                        <th>City</th>
+                    </tr>
+                    <td>Computer Engineering</td>
+                    <td> Pune</td>
+                </tr>
+                </table>
+            </td>
+                </table>
+            </center>
+            </body>
+            </html>

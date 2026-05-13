@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PHP Array Example</title>
+</head>
+
+<body>
+
+<?php
+
+/* Create Array */
+$students = array("Arya", "Rahul", "Sneha", "Amit");
+
+echo "<h2>Student Names</h2>";
+
+/* Display Array Values */
+echo $students[0];
+echo "<br>";
+
+echo $students[1];
+echo "<br>";
+
+echo $students[2];
+echo "<br>";
+
+echo $students[3];
+
+?>
+
+</body>
+</html>

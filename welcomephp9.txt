@@ -1,0 +1,11 @@
+<?php
+
+echo "<h2>Welcome Student</h2>";
+
+echo "Current Date: " . date("d-m-Y");
+
+echo "<br><br>";
+
+echo "Current Time: " . date("h:i:s A");
+
+?>
